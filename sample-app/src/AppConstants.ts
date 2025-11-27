@@ -1,0 +1,5 @@
+export const COMETCHAT_CONSTANTS = {
+  APP_ID: "16722127cd50b9e7e",
+  REGION: "IN",
+  AUTH_KEY: "9457baf0203f23cf34e7b0d2ca262967cc93d62e"
+}
